@@ -1,1 +1,1 @@
-back to [page 1](Index)
+back to [Home](Home)
