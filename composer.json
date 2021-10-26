@@ -1,4 +1,5 @@
 {
+    "name":"the-pix-project/rules",
     "type": "library",
     "license": "proprietary",
     "minimum-stability": "stable",
