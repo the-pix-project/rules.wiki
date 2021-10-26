@@ -1,3 +1,3 @@
 Welcome to the rules wiki!
 
-Go to [Test Page](Test_Page)
+Go to [Test Page](Test_page)
