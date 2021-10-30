@@ -14,6 +14,6 @@ Just follow the instructions on Temple, create your wallet, then sign-in on [hic
 
 ## Next: getting your first PIXEGG!
 
-In the future, you'll be able to purchase all of these from right here on the PIX website. But for the moment, all PIXEGGS and ITEMS are available [directly on hicetnunc](https://www.hicetnunc.xyz/pixegg)! Follow the link, chose your favorite egg and click on **COLLECT**!
+In the future, you'll be able to purchase all PIXEGGS and ITEMS from right here on the PIX website. But for the moment, they're all available [directly on hicetnunc](https://www.hicetnunc.xyz/pixegg)! Follow the link, chose your favorite egg and click on **COLLECT**!
 
 Then you will be ready to [burn your new PIXEGG and obtain your first PIX](Pixeggs.md)!
