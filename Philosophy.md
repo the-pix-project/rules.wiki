@@ -1,0 +1,1 @@
+# Our philosophy about The PIX and NFTs
