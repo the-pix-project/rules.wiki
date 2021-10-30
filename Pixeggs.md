@@ -20,5 +20,14 @@ These current series of PIXEGGS are available at the moment:
 * **150 LEGENDARY EGGS** available at v1 launch
 * **66 EVIL EGGS** available at v1 launch
 
+Each type of PIXEGG increase the drop rate of the following:
+
+* Rare _perks_ and _looks_ drops at hatch
+* Equiped _items_ sprites and points
+* _Background_ and _frame_ colors and effects
+* Chances of _items_ dropping on hatch
+
 ## The burning mechanism
+
+Using [hicetnunc](https://www.hicetnunc.xyz/) _burning mechanism_, you can make hatch your PIXEGG! It will be replaced by a unique 1/1 PIX generated just for you. 
 
