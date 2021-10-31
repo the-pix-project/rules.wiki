@@ -1,3 +1,4 @@
+# Our philosophy about The PIX and NFTs
 PIX allows users to **interact** with the **content of their PIX NFTs** via multiple **mechanics**.
 
 Users can **send $EVIL and $DARK tokens to sacrifice.tez** before performing an action to **add power and special properties** to their PIX/egg. 
