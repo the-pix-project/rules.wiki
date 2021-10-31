@@ -85,7 +85,7 @@ Interaction notes: a PIX can be both Immortal and Resurrected, and also both Gho
 
 
 ## Ghost PIX
-![Ghost PIX icon](https://media.discordapp.net/attachments/688132602086948868/904324282136530965/iconset_stats_skills_6.png)
+![Ghost PIX icon](https://media.discordapp.net/attachments/688132602086948868/904322673012781056/iconset_halloween__3.png)
 _"I'm a ghost, I can disappear if I'm burnt again."_
 Drop rate: 5%
 Points: +150
