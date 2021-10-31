@@ -20,7 +20,6 @@ Thanks, we wish you all the best drops!
 * [Reroll your PIX to change its traits](Reroll.md)
 
 ## About:
-* [Every Perk from V1](Perks.md)
 * [PIX roadmap and strategy](Roadmap.md)
 * [The PIX scores formula](Scores.md)
 * [Our philosophy about The PIX and NFTs](Philosophy.md)
