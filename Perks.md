@@ -12,5 +12,6 @@ In that sense, they are similar to Items, except that Items may get their qualit
 ## Current perks in V1
 This is a list of every Perk in PIX V1, with their perk icon, name, description, score and effects.
 
+# Beta PIX
 
 
