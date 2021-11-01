@@ -44,7 +44,7 @@ _example: a pix with 999.999 sacrificed EVIL will always receive a Black basebal
 # Current items in V1
 
 ## Baseball Bat
-![Baseball Bat NFT](https://media.discordapp.net/attachments/688132602086948868/904829206465249361/item_video_bat.gif)
+![Baseball Bat NFT](https://i.imgur.com/XPRqanZ.gif)
 _"Homerunning my way home."_[Item page](https://www.hicetnunc.xyz/objkt/488499)
 [<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488499)
 Item Category: Right Hand
