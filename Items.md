@@ -50,7 +50,7 @@ _"Homerunning my way home."_
 [<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488499)
 
 Item Category: Right Hand
-Points: +70
+Base Points: +80
 
 Baseball Bat adds a bat to your PIX. That baseball bat receives a random quality, between 5 different qualities, each quality rewards:
 * Wooden Bat: +4pts
@@ -58,4 +58,41 @@ Baseball Bat adds a bat to your PIX. That baseball bat receives a random quality
 * Golden Bat: +12pts
 * Diamond Bat: +16pts
 * EVIL Black Bat: +20pts
-Sacrificed Evil (already on the PIX and added) improves chances to receive the EVIL Dark bat quality, and 
+Sacrificed Evil (already on the PIX and added) improves chances to receive the EVIL Dark bat quality.
+
+Baseball Bat points are less variable than Swords points, because the Item base points are higher, and there is only one item kind. Baseball Bat points will always range between 74 and 90.
+
+
+
+
+## Epic Sword
+![Epic Sword NFT](https://media.discordapp.net/attachments/688132602086948868/904844784982691950/item_video_sword-github.gif)
+
+_"Become the finest edge! Adds a sword to your PIX."_
+[<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488499)
+
+Item Category: Right Hand
+Base Points: +35
+
+Epic Sword adds a sword to your PIX. 
+There are multiple types of swords, and multiple sword qualities, making Epic Sword have a more variable score. Maximum sword points are really high, but minimum points are slightly inferior to those of the bat.
+
+The sword is of a random kind, there are 5 types of swords:
+* Iron Sword: +10pts
+* Falchion: +18pts
+* Evil Nightmarish Sword: +36pts
+* Master's Katana: +55pts
+* The Ultimate Dark Evil Sword: +66pts
+Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive The Ultimate Dark Evil Sword (influenced by both), Master's Katana (influenced by $DARK) and Evil Nightmarish Sword (influenced by $EVIL).
+
+The sword receives a random quality, between 6 different qualities, each quality rewards:
+* Rusty, sleeping edge (LV1): +2pts
+* Steely, fresh blade (LV2): +4pts
+* Daring, deep blade (LV3): +8pts
+* Alive, mastered blade (LV4): +12pts
+* EVIL infused blade (LV5): +16pts
+* DARK, awakened blade (LV6): +20pts
+Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive the EVIL and DARK qualities.
+
+_A maxed sword is The Ultimate Dark Evil Sword with the DARK, awakened blade quality, scoring for 121 + (Item in inventory current rarity) + (Sword type rarity) + (Sword quality rarity) for a maximum of 151._
+
