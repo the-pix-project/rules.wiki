@@ -87,7 +87,7 @@ The sword is of a random kind, there are 5 types of swords:
 
 Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive The Ultimate Dark Evil Sword (influenced by both), Master's Katana (influenced by $DARK) and Evil Nightmarish Sword (influenced by $EVIL).
 
-The sword receives a random quality, between 6 different qualities, each quality rewards:
+The sword also receives a random quality, between 6 different qualities, each quality rewards:
 * Rusty, sleeping edge (LV1): +2pts
 * Steely, fresh blade (LV2): +4pts
 * Daring, deep blade (LV3): +8pts
@@ -98,4 +98,52 @@ The sword receives a random quality, between 6 different qualities, each quality
 Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive the EVIL and DARK qualities.
 
 _A maxed sword is The Ultimate Dark Evil Sword with the DARK, awakened blade quality, scoring for 121 + (Item in inventory current rarity) + (Sword type rarity) + (Sword quality rarity) for a maximum of 151._
+
+
+
+
+
+
+## Knight Helmet
+![Epic Sword NFT](https://media.discordapp.net/attachments/688132602086948868/904854114326958130/item_video-github.gif)
+
+_"Armored brain! Adds a helmet to your PIX."_
+
+[<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488488)
+
+Item Category: Helmet
+Base Points: +35
+
+Knight helmet adds a helmet to your PIX. 
+There are multiple types of helmets, and multiple helmet qualities, making Knight Helmet have a more variable score.
+
+_Interaction Notes: When a helmet gets equipped on a PIX, its special head and hat are deleted from its data, so be careful with adding helmet to a PIX with special head._
+
+The helmet is of a random kind, there are 6 types of helmets:
+* Rookie Helmet: +20pts
+* Captain Helmet: +30pts
+* Guardian Helmet: +45pts
+* Boss Knight Helmet: +55pts
+* EVIL Warmaster Helmet: +60pts
+* DARK Soul Endgame Helmet: +60pts
+
+Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive better helmets.
+
+The helmet also receives a random quality, between 6 different qualities, each quality rewards:
+* Rusty, ancient Helmet: +2pts
+* Steel Soldier Helmet: +4pts
+* Golden Elite Soldier Helmet: +6pts
+* Diamond Hero Helmet: +8pts
+* Black Necro DARK Helmet: +18pts
+* Awakened White DARK Helmet: +18pts
+* EVIL Infused Pink Helmet: +18pts
+* EVIL Executor Black Helmet: +18pts
+
+
+Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive the EVIL and DARK qualities.
+Egg Tier also improves chances to have good qualities.
+
+_A maxed helmet is any of the 2 best helmets with any of the 4 best qualities, scoring for 113 + (Item in inventory current rarity) + (Helmet type rarity) + (Helmet quality rarity) for a maximum of 143._
+
+
 
