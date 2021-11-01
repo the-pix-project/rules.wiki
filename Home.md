@@ -1,5 +1,7 @@
 # Rules Book is coming soon
 
+>>> You can already [visit the Wiki](https://github.com/the-pix-project/rules/wiki) until Rules Book is fully complete.
+
 Hi everyone! This message is written a few minutes before v1 launch. We were really busy working on the hatch engine and website development all along, with our best efforts and attention. This section is still empty for the most part, so for the moment, thanks to consider these few pages as a sneak peek on what it will be in a few days ;)
 
 Until then, you still can find some information on [our old web page](http://www.pix.haus/), and talk with us on [Discord](https://discord.gg/8zjJ69pFhu) or [Twitter](https://twitter.com/thepix_tez). 
