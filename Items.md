@@ -69,7 +69,8 @@ Baseball Bat points are less variable than Swords points, because the Item base 
 ![Epic Sword NFT](https://media.discordapp.net/attachments/688132602086948868/904844784982691950/item_video_sword-github.gif)
 
 _"Become the finest edge! Adds a sword to your PIX."_
-[<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488499)
+
+[<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488505)
 
 Item Category: Right Hand
 Base Points: +35
