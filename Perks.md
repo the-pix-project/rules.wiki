@@ -1,5 +1,3 @@
-#Perks are PIX powers and give them special effects and visuals.
-
 Perks are special skills or elements that change **mechanics, visuals or both** on the PIX.
 
 Perks also reward score points, making the PIX better from a score perspective.
