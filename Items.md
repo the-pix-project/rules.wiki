@@ -10,5 +10,5 @@ Items are persistent, meaning no matter how many times you reroll, burn or sacri
 In that sense, they are similar to Perks, except that Items may get their quality rerolled during a PIX lifetime whereas Perks never change at all.
 The other difference is that Items get manually equipped whereas Perks automatically appear on PIX after some Actions.
 
-# Current perks in V1
+# Current items in V1
 Under construction!
