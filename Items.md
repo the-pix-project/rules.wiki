@@ -9,6 +9,7 @@ If possible, waiting items get equipped on the next PIX that gets reminted.
 In the PIX universe, every item is an NFT. That means items are held in a Tezos wallet as tokens. These kind of tokens are called non-fungible tokens, because each token related to a unique edition of a content piece. 
 PIX NFT and items NFT are OBJKTs, minted on hicetnunc.xyz. This is a standard format to mint art content on the Tezos blockchain.
 By being NFT, items can be given from any wallet to any other wallet. Transfer time is using the Tezos blockchain and takes about one minute to perform.
+
 _If you're new to the Tezos blockchain, we recommend creating a wallet using Temple, and buying Tezos using an exchange like Coinbase or Binance._
 
 ## How to use items
