@@ -84,6 +84,7 @@ The sword is of a random kind, there are 5 types of swords:
 * Evil Nightmarish Sword: +36pts
 * Master's Katana: +55pts
 * The Ultimate Dark Evil Sword: +66pts
+
 Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive The Ultimate Dark Evil Sword (influenced by both), Master's Katana (influenced by $DARK) and Evil Nightmarish Sword (influenced by $EVIL).
 
 The sword receives a random quality, between 6 different qualities, each quality rewards:
@@ -93,6 +94,7 @@ The sword receives a random quality, between 6 different qualities, each quality
 * Alive, mastered blade (LV4): +12pts
 * EVIL infused blade (LV5): +16pts
 * DARK, awakened blade (LV6): +20pts
+
 Sacrificed $EVIL and $DARK (already on the PIX and added) and Egg Tier improve chances to receive the EVIL and DARK qualities.
 
 _A maxed sword is The Ultimate Dark Evil Sword with the DARK, awakened blade quality, scoring for 121 + (Item in inventory current rarity) + (Sword type rarity) + (Sword quality rarity) for a maximum of 151._
