@@ -29,12 +29,12 @@ The next PIX that can equip the item will equip it.
 You cannot equip 2 items from the same Category on a PIX, meaning that a PIX with a Baseball Bat will be ignored by a waiting Epic Sword.
 You cannot equip items on burnt DUOs, they will be ignored by waiting items.
 
-## Item persistence
+## Item Persistence
 Items are persistent, meaning no matter how many times you reroll, burn or sacrifice a PIX, its Inventory stays the same.
 In that sense, they are similar to Perks, except that Items may get their quality rerolled during a PIX lifetime whereas Perks never change at all.
 The other difference is that Items get manually equipped whereas Perks automatically appear on PIX after some Actions.
 
-## Item randomizer
+## Item are Randomized
 Almost every item gets re-rolled each time a PIX is reminted.
 That means its quality and sprite, when different sprites are possible, are rerolled each time a PIX is transformed by the engine. The total score an item rewards is variable because of this.
 The item randomizer adds a layer of strategy to PIX composition, allowing to reroll bad items, but adding a risk when rerolling a PIX with good items.
