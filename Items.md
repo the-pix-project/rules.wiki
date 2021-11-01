@@ -105,7 +105,7 @@ _A maxed sword is The Ultimate Dark Evil Sword with the DARK, awakened blade qua
 
 
 ## Knight Helmet
-![Knight Helmet NFT](https://media.discordapp.net/attachments/688132602086948868/904864115464491058/item_video-github.gif)
+![Knight Helmet NFT](https://media.discordapp.net/attachments/688132602086948868/904864555245658132/item_video-github.gif)
 
 _"Armored brain! Adds a helmet to your PIX."_
 
