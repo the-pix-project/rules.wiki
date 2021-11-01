@@ -50,7 +50,6 @@ _"Homerunning my way home."_
 [<< Item NFT page >>](https://www.hicetnunc.xyz/objkt/488499)
 
 Item Category: Right Hand
-
 Points: +70
 
 Baseball Bat adds a bat to your PIX. That baseball bat receives a random quality, between 5 different qualities, each quality rewards:
