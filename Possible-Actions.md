@@ -1,0 +1,1 @@
+![Burn to reroll scheme](https://media.discordapp.net/attachments/688132602086948868/905201599104843796/wiki_schema_burn_reroll.png)
