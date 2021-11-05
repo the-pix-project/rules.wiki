@@ -26,7 +26,12 @@ _Every pix born from a Legendary Egg is Immortal._
 Burning one or multiple [Items](https://github.com/the-pix-project/rules/wiki/Items), then a PIX, will equip the PIX with the item.
 The PIX will be reminted identical, only his Items may change quality, because items always change quality when PIX is reminted.
 
-_Note: Items don't equip on a PIX that already has this item, or an item from the same category._
+_Notes: 
+-Items also equip on Eggs, allowing you to spawn a PIX with an item in its Inventory.
+-Items also equip on sacrificed PIX.
+-Items don't equip on a PIX that already has this item, or an item from the same category.
+-Items don't equip on duos._
+
 
 
 
