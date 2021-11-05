@@ -26,7 +26,7 @@ That means the rarity part of a PIX score will vary over time.
 Rarity adds to Base points.
 
 
-##Scoring strategies
+## Scoring strategies
 * Since Perks reward for points, good scoring may imply looking for PIX that have Perks, like Immortal (+35), Aureoled (+50), or Ghost (+150). Starting from a beta PIX will make scoring easier, as the Perk is worth +100 points.
 * Immortal PIX can get rerolled an infinite amount of times, meaning you can end with a good outfit with a good score. The face and body traits don't get rerolled though.
 * Items also reward for points, especially their visuals, that reward for a very variable amount (depending sprite and color), that means rerolling a PIX with a bad item may end up raising its score.
