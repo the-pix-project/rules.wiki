@@ -4,7 +4,7 @@
 
 To get yours, simply visit our [hicetnunc profile](https://www.hicetnunc.xyz/pixegg), sign-in with [your wallet](Start.md) and click on collect!
 
-## Supply and differences between all of the Eggs
+## Supply and differences between Eggs
 
 These past series of Eggs are sold out, but you may still find a few on secondary market:
 
