@@ -1,1 +1,0 @@
-# The PIX scores formula
