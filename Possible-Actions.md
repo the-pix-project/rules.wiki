@@ -29,14 +29,18 @@ The PIX will be reminted identical, only his Items may change quality, because i
 _Note: Items don't equip on a PIX that already has this item, or an item from the same category._
 
 
-***
 
+
+***
 
 
 ![Sacrifice to duo scheme](https://media.discordapp.net/attachments/688132602086948868/906218390862057482/wiki_schema_burn_duo.png)
 ## Burning a duo to receive each PIX as a separate NFT
 Burning a duo will split it into 2 single PIX.
 They will spawn exactly the same as they were in the duo, except item visuals which are rerolled at each remint.
+
+
+***
 
 
 ![Sacrifice to duo scheme](https://media.discordapp.net/attachments/688132602086948868/905224128343183370/wiki_schema_sacrifice_duo.png)
