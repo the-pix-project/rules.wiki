@@ -1,4 +1,4 @@
-PIX allows owners of NFT from the game to take some Actions.
+PIX allows owners of NFT from the game to **interact** with the **content of their PIX NFTs** via multiple **Actions**.
 Actions are mostly driven by 3 axes:
 - Scoring, in the form of trying to achieve the best possible score with a PIX, by editing its content, inventory, and visuals.
 - Art, in the form of trying to achieve the most beautiful PIX.
