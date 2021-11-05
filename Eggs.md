@@ -1,5 +1,3 @@
-# Burn an Egg and receive your PIX
-
 ## What are Eggs?
 
 **Eggs** are unique NFTs that you can hatch to obtain a unique and randomly-generated PIX!
