@@ -1,3 +1,35 @@
+
+
+***
+
+![Burn an egg scheme](https://media.discordapp.net/attachments/688132602086948868/905213006223396944/wiki_schema_burn_equip.png)
+## Burning an Egg to receive a PIX
+The base action in PIX, effectively allowing users to receive a character in exchange for the Egg NFT.
+Burning one or multiple Eggs, will spawn the equal amount as PIX.
+According to the Egg, PIX will receive different powers:
+
+-Common Eggs have moderate chances to receive special traits known as [Perks](https://github.com/the-pix-project/rules/wiki/Perks) at birth. 
+They also are likely to generate medium [Item](https://github.com/the-pix-project/rules/wiki/Items) visuals at each remint, since Item visuals change at each remint.
+
+-Rare Eggs have better chances to receive Perks at birth, and are likely to receive better Item visuals. They will also spawn with a Rare blue ribbon around the picture, rewarding for points.
+
+-Epic Eggs have even better chances to receive Perks at birth, and are likely to receive better Item visuals.
+For example, an Epic Egg has 10% chances to be Immortal at birth. They will also spawn with an Epic purple ribbon around the picture, rewarding for points.
+
+-Legendary Eggs have the best chances to receive Perks at birth, and are likely to receive the best Item visuals, along with Evil Eggs.
+Every Legendary PIX is Immortal at birth, allowing to reroll it infinitely and change its cloth.
+
+-Evil Eggs hatch into a demon called The Absolute Evil. The demon is Immortal, allowing you to reroll its demon features (since it wears no cloth).
+Its face will keep being the same.
+
+_Notes: 
+-Items also equip on Eggs, allowing you to spawn a PIX with an item in its Inventory.
+
+
+***
+
+
+
 ![Burn to reroll scheme](https://media.discordapp.net/attachments/688132602086948868/905212986594050058/wiki_schema_burn_reroll.png)
 ## Burning a PIX to reroll the character
 Burning a PIX, only a PIX, nothing else, will trigger death mechanics on the PIX.
