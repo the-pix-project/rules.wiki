@@ -12,7 +12,7 @@ In the PIX universe, Actions imply either:
 ***
 ## Sacrificing tokens before Actions
 PIX relies on both NFT and tokens.
-The tokens are the [Evil Coin ($EVIL)](https://quipuswap.com/swap?to=KT1Ava7Qm338ZJj83P1ZhNbGkaRZM8N1FsPD_0&from=tez) and the [DARK Evil Coin](https://quipuswap.com/swap?to=KT1CYyafaf8FybXzny7VZK93tfktVSw1N3Rd_0&from=tez) ($DARK).
+The tokens are the [Evil Coin ($EVIL)](https://quipuswap.com/swap?to=KT1Ava7Qm338ZJj83P1ZhNbGkaRZM8N1FsPD_0&from=tez) and the [DARK Evil Coin ($DARK)](https://quipuswap.com/swap?to=KT1CYyafaf8FybXzny7VZK93tfktVSw1N3Rd_0&from=tez).
 
 These tokens allow to receive better:
 -Items and item colors: this is also factored by Egg Tier (beta/common/rare/epic/legendary/evil)
