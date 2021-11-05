@@ -1,8 +1,13 @@
+## User Interaction using NFT
 PIX allows owners of NFT from the game to **interact** with the **content of their PIX NFTs** via multiple **Actions**.
 Actions are mostly driven by 3 axes:
 - Scoring, in the form of trying to achieve the best possible score with a PIX, by editing its content, inventory, and visuals.
 - Art, in the form of trying to achieve the most beautiful PIX.
 - Experimenting, in the form of trying to mix elements and create new characters. Experimenting is both score and art driven.
+
+In the PIX universe, Actions imply either:
+- Transfers to a burn address (using hicetnunc burn feature)
+- Transfers to the sacrifice.tez address (using your own wallet and sending the NFT)
 
 ***
 ## Sacrificing tokens before Actions
