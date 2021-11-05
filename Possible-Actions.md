@@ -23,7 +23,7 @@ Every Legendary PIX is Immortal at birth, allowing to reroll it infinitely and c
 Its face will keep being the same.
 
 _Notes: 
--Items also equip on Eggs, allowing you to spawn a PIX with an item in its Inventory.
+-Items also equip on Eggs, allowing you to spawn a PIX with an item in its Inventory._
 
 
 ***
