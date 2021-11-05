@@ -1,4 +1,4 @@
-# Rules Book is coming soon
+# Rules Book is under construction
 
 >>> You can already [visit the Wiki](https://github.com/the-pix-project/rules/wiki) until Rules Book is fully complete.
 
