@@ -2,7 +2,7 @@
 
 ***
 
-![Burn an egg scheme](https://media.discordapp.net/attachments/688132602086948868/905213006223396944/wiki_schema_burn_equip.png)
+![Burn an egg scheme](https://media.discordapp.net/attachments/688132602086948868/906229241396461698/wiki_schema_burn_egg.png)
 ## Burning an Egg to receive a PIX
 The base action in PIX, effectively allowing users to receive a character in exchange for the Egg NFT.
 Burning one or multiple Eggs, will spawn the equal amount as PIX.
