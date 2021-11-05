@@ -27,7 +27,11 @@ Quantity to **trigger the effect** is variable:
 
 ![Burn an egg scheme](https://media.discordapp.net/attachments/688132602086948868/906229241396461698/wiki_schema_burn_egg.png)
 ## Burning an Egg to receive a PIX
+**Burning Eggs** is the basic and most straightforward Action in the game.
+Burning an Egg will allow you to receive your PIX from this egg, with every added powers and items, after it is hatched.
+Hatching takes about 48 hours and is done using PIX hatch engine, on our administrator side.
 The base action in PIX, effectively allowing users to receive a character in exchange for the Egg NFT.
+
 Burning one or multiple Eggs, will spawn the equal amount as PIX.
 According to the Egg, PIX will receive different powers:
 
