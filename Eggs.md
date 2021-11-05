@@ -31,5 +31,5 @@ Each type of PIXEGG increase the drop rate of the following:
 
 Using [hicetnunc](https://www.hicetnunc.xyz/) _burning mechanism_, you can make hatch your Egg. It will be replaced by a unique 1/1 PIX generated just for you. 
 This is possible thanks to our hatch engine, that Remints PIX NFTs that get burnt, and send the remints back to users who burnt the NFTs.
-This enables infinite cycles of burning and remints on certain PIX.
+This enables cycles of burning and remints on certain PIX.
 
