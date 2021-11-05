@@ -17,5 +17,8 @@ _Every pix born from a Legendary Egg is Immortal._
 
 
 ![Burn to equip scheme](https://media.discordapp.net/attachments/688132602086948868/905213006223396944/wiki_schema_burn_equip.png)
+## Burning a PIX to equip an item
+Burning one or multiple [Items](https://github.com/the-pix-project/rules/wiki/Items), then a PIX, will equip the PIX with the item.
+The PIX will be reminted identical, only his Items may change quality, because items always change quality when PIX is reminted.
 
 ![Sacrifice to duo scheme](https://media.discordapp.net/attachments/688132602086948868/905224128343183370/wiki_schema_sacrifice_duo.png)
