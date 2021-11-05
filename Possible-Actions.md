@@ -16,9 +16,32 @@ _Every pix born from a Legendary Egg is Immortal._
 -Everytime you attempt a reroll, the pix has 5% chances to reborn as an Immortal, and 5% chances to be reborn as a Ghost.
 
 
+
+
+
+***
+
 ![Burn to equip scheme](https://media.discordapp.net/attachments/688132602086948868/905213006223396944/wiki_schema_burn_equip.png)
 ## Burning a PIX to equip an item
 Burning one or multiple [Items](https://github.com/the-pix-project/rules/wiki/Items), then a PIX, will equip the PIX with the item.
 The PIX will be reminted identical, only his Items may change quality, because items always change quality when PIX is reminted.
 
+_Note: Items don't equip on a PIX that already has this item, or an item from the same category._
+
+
+***
+
+
+
+![Sacrifice to duo scheme](https://media.discordapp.net/attachments/688132602086948868/906218390862057482/wiki_schema_burn_duo.png)
+## Burning a duo to receive each PIX as a separate NFT
+Burning a duo will split it into 2 single PIX.
+They will spawn exactly the same as they were in the duo, except item visuals which are rerolled at each remint.
+
+
 ![Sacrifice to duo scheme](https://media.discordapp.net/attachments/688132602086948868/905224128343183370/wiki_schema_sacrifice_duo.png)
+## Sacrificing 2 single PIX to receive them as a combined NFT
+If you send 2 PIX to sacrifice.tez (aka the Sacrificial Pit), you'll receive a duo PIX, which is a single NFT combining both PIX.
+Duo PIX accounts for double the score of an average PIX, effectively allowing to reach a better score than single ones.
+
+_Note: PIX sent to sacrifice.tez will also equip items that are waiting to be equipped, if possible._
