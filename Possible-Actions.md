@@ -1,3 +1,26 @@
+PIX allows owners of NFT from the game to take some Actions.
+Actions are mostly driven by 3 axes:
+- Scoring, in the form of trying to achieve the best possible score with a PIX, by editing its content, inventory, and visuals.
+- Art, in the form of trying to achieve the most beautiful PIX.
+- Experimenting, in the form of trying to mix elements and create new characters. Experimenting is both score and art driven.
+
+***
+## Sacrificing tokens before Actions
+PIX relies on both NFT and tokens.
+The tokens are the [Evil Coin ($EVIL)](https://quipuswap.com/swap?to=KT1Ava7Qm338ZJj83P1ZhNbGkaRZM8N1FsPD_0&from=tez) and the [DARK Evil Coin](https://quipuswap.com/swap?to=KT1CYyafaf8FybXzny7VZK93tfktVSw1N3Rd_0&from=tez) ($DARK).
+
+These tokens allow to receive better:
+-Items and item colors: this is also factored by Egg Tier (beta/common/rare/epic/legendary/evil)
+-Epic traits at birth: there are Evil wings, horns, eyes if you spend $EVIL, and there are Dark masks, wings, and special pets if you spend $DARK. These traits have tiers. There also are distortion auras, deforming the background, and these auras depend on spent $EVIL.
+Please note that these epic traits are granted at birth, meaning only PIX from an egg or a reroll with get new epic traits according to a new amount of tokens.
+_example: sacrificing 0.5 $EVIL then burning an egg will give a PIX with evil traits, but sacrificing 0.5 $EVIL then burning a sword then a PIX will only boost the sword, the PIX will visually stay the same. _
+
+Quantity to **trigger the effect** is variable:
+- 0.1 $EVIL mostly gives 10% to receive epic traits and good items.
+- 1.0 $EVIL is the max, giving 100% chances to receive epic traits and good items.
+- **Never spend more than 1.0 $EVIL on a PIX!** It won't produce new effects.
+- $DARK has a *2 factor, making 0.5 $DARK the 100% ceiling. **Never spend more than 0.5 $DARK on a PIX!**
+
 
 
 ***
